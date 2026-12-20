@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Book a consultation | Jayaishu Boutique &amp; Tailoring</title>
+<meta name="description" content="Book a consultation or send an enquiry to Jayaishu Boutique &amp; Tailoring in Johor Bahru.">
+<meta name="theme-color" content="#1d1e21">
+<meta property="og:title" content="Book a consultation | Jayaishu Boutique &amp; Tailoring">
+<meta property="og:description" content="Book a consultation or send an enquiry to Jayaishu Boutique &amp; Tailoring in Johor Bahru.">
+<meta property="og:type" content="website">
+<link rel="icon" href="images/favicon.png">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind+Madurai:wght@400;500;600&amp;family=Marcellus&amp;display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="p-book">
+<a class="skip" href="#main">Skip to content</a>
+<div class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="images/monogram.png" alt="" width="46" height="51"><span><b>JAYAISHU</b><span>Boutique &amp; Tailoring</span></span></a>
+    <button id="menu-button" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Main">
+      <a href="services.html">Services</a>
+      <a href="collection.html">Collection</a>
+      <a href="design.html">Design a blouse</a>
+      <a href="about.html">About</a>
+      <a href="faq.html">FAQ</a>
+      <a class="btn" href="book.html" aria-current="page">Book a consultation</a>
+    </nav>
+  </div>
+</div>
+<main id="main">
+<header class="cloth mast"><div class="wrap"><h1>Book a consultation</h1><p>Tell us what you need and when. We will reply to agree a time.</p></div></header>
+<div class="zari"></div>
+<section class="band"><div class="wrap book">
+  <div>
+    <form id="enquiry" novalidate>
+      <div id="about-item" hidden><div class="pic"></div><div><strong></strong><p></p></div><button type="button" class="text-btn" id="remove-item">Remove</button></div>
+      <div class="pair">
+        <div class="field"><label for="name">Your name</label><input id="name" name="name" autocomplete="name" required aria-describedby="name-error"><p class="error" id="name-error" hidden></p></div>
+        <div class="field"><label for="phone">Phone or WhatsApp</label><input id="phone" name="phone" type="tel" autocomplete="tel" required aria-describedby="phone-error"><p class="error" id="phone-error" hidden></p></div>
+      </div>
+      <div class="pair">
+        <div class="field"><label for="service">What do you need?</label><select id="service" name="service" required aria-describedby="service-error"><option value="">Choose one</option>
+          <option data-key="blouse">Custom tailoring or designer blouse</option><option data-key="handwork">Bridal embroidery (Aari, Maggam, Zardozi)</option><option data-key="saree">Saree pre-pleating, fall and pico, or kuchu</option><option data-key="family">Men's or kids' ethnic wear</option><option data-key="alterations">Alterations, upcycling or repairs</option><option data-key="express">Express stitching (24 to 72 hours)</option><option data-key="bridal">Bridal or family consultation</option><option data-key="other">Something else</option></select><p class="error" id="service-error" hidden></p></div>
+        <div class="field"><label for="date">Preferred visit date <span>(optional)</span></label><input id="date" name="date" type="date" aria-describedby="date-error"><p class="error" id="date-error" hidden></p></div>
+      </div>
+      <div class="field"><label for="notes">Anything we should know <span>(optional)</span></label><textarea id="notes" name="notes" placeholder="Event date, fabric you have, style you like"></textarea></div>
+      <button class="btn" type="submit">Prepare my enquiry</button>
+    </form>
+    <div id="ready" hidden>
+      <h2 tabindex="-1">Your enquiry is ready</h2>
+      <p id="ready-note" style="margin-top:12px"></p>
+      <pre id="message-text"></pre>
+      <div class="actions"><a class="btn" id="open-message" href="#" hidden>Open WhatsApp</a><button type="button" class="btn line" id="copy-message">Copy message</button><button type="button" class="text-btn" id="edit-message">Change something</button></div>
+    </div>
+    <noscript><p>This form needs JavaScript switched on.</p></noscript>
+  </div>
+  <aside class="visit">
+    <h2>Visit us</h2>
+    <h3>Where</h3><p data-fill="address">B-G-20, Residensi Anjung Hijauan, Jalan Mutiara 1/15, Taman Mutiara Mas, 81300 Skudai, Johor</p><p data-if="map" hidden><a data-link="map" href="#" target="_blank" rel="noopener">Open in Google Maps</a></p>
+    <h3>Opening hours</h3><p data-fill="hours">Every day, 10:00 am to 10:00 pm</p><p data-fill="closed"></p><p data-if="hours-unconfirmed" hidden>Please check with us before you visit.</p>
+    <div data-if="phone" hidden><h3>Phone and WhatsApp</h3><p><a data-link="phone" data-fill="phone" href="#"></a></p></div>
+    <div data-if="email" hidden><h3>Email</h3><p><a data-link="email" data-fill="email" href="#"></a></p></div>
+    <h3>Good to bring</h3><p>Your saree or fabric, a blouse that fits you well, and any pictures of styles you like.</p>
+  </aside>
+</div></section>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <img src="images/logo.png" width="210" height="219" alt="Jayaishu Boutique &amp; Tailoring logo: a threaded needle through the letters JI, with scissors and a measuring tape" loading="lazy">
+    <div><h2>Visit</h2><p data-fill="address">B-G-20, Residensi Anjung Hijauan, Jalan Mutiara 1/15, Taman Mutiara Mas, 81300 Skudai, Johor</p><p data-fill="hours">Every day, 10:00 am to 10:00 pm</p><p data-fill="closed"></p></div>
+    <div><h2>Explore</h2><ul><li><a href="services.html">Services</a></li><li><a href="collection.html">Collection</a></li><li><a href="design.html">Design a blouse</a></li><li><a href="about.html">About</a></li><li><a href="faq.html">Common questions</a></li></ul></div>
+    <div><h2>Contact</h2><ul><li><a href="book.html">Book a consultation</a></li><li data-if="whatsapp" hidden><a data-link="whatsapp" href="#" target="_blank" rel="noopener">WhatsApp</a></li><li data-if="phone" hidden><a data-link="phone" data-fill="phone" href="#"></a></li><li data-if="email" hidden><a data-link="email" data-fill="email" href="#"></a></li><li data-if="instagram" hidden><a data-link="instagram" href="#" target="_blank" rel="noopener">Instagram</a></li><li data-if="tiktok" hidden><a data-link="tiktok" href="#" target="_blank" rel="noopener">TikTok</a></li><li data-if="facebook" hidden><a data-link="facebook" href="#" target="_blank" rel="noopener">Facebook</a></li></ul></div>
+  </div>
+  <div class="copy"><p style="width:min(1200px,100% - 40px);max-width:none;margin-inline:auto">&copy; <span data-year>2026</span> Jayaishu Boutique &amp; Tailoring. All rights reserved.</p></div>
+</footer>
+<a class="wa" data-if="whatsapp" data-link="whatsapp" href="#" target="_blank" rel="noopener" hidden>WhatsApp us</a>
+<script src="js/config.js"></script>
+<script src="js/blouse.js"></script>
+<script src="js/site.js"></script>
+</body>
+</html>

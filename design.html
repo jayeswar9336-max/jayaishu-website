@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Design a blouse | Jayaishu Boutique &amp; Tailoring</title>
+<meta name="description" content="Choose the neckline, sleeves, colour and handwork for your saree blouse, see it drawn, and send the design to Jayaishu Boutique &amp; Tailoring.">
+<meta name="theme-color" content="#1d1e21">
+<meta property="og:title" content="Design a blouse | Jayaishu Boutique &amp; Tailoring">
+<meta property="og:description" content="Choose the neckline, sleeves, colour and handwork for your saree blouse, see it drawn, and send the design to Jayaishu Boutique &amp; Tailoring.">
+<meta property="og:type" content="website">
+<link rel="icon" href="images/favicon.png">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind+Madurai:wght@400;500;600&amp;family=Marcellus&amp;display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="p-design">
+<a class="skip" href="#main">Skip to content</a>
+<div class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="images/monogram.png" alt="" width="46" height="51"><span><b>JAYAISHU</b><span>Boutique &amp; Tailoring</span></span></a>
+    <button id="menu-button" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Main">
+      <a href="services.html">Services</a>
+      <a href="collection.html">Collection</a>
+      <a href="design.html" aria-current="page">Design a blouse</a>
+      <a href="about.html">About</a>
+      <a href="faq.html">FAQ</a>
+      <a class="btn" href="book.html">Book a consultation</a>
+    </nav>
+  </div>
+</div>
+<main id="main">
+<header class="cloth mast"><div class="wrap"><h1>Design your saree blouse</h1><p>Make your choices and the drawing follows. It is a starting point for our conversation, and the final blouse is cut to your measurements.</p></div></header>
+<div class="zari"></div>
+<section class="band"><div class="wrap design">
+  <div class="preview">
+    <div class="stage" id="canvas"></div>
+    <div class="after">
+      <p id="summary" aria-live="polite"></p>
+      <div class="actions"><a class="btn" id="send-design" href="book.html">Send this design</a><button class="btn line" type="button" id="save-picture">Save picture</button><button class="text-btn" type="button" id="reset">Start again</button></div>
+    </div>
+  </div>
+  <form id="designer">
+    <fieldset><legend>Neckline</legend><div class="necks" id="opt-neck"></div></fieldset>
+    <fieldset><legend>Sleeves</legend><div class="opts" id="opt-sleeve"></div><p class="hint" id="sleeve-note" hidden>This neckline is drawn without sleeves.</p></fieldset>
+    <fieldset><legend>Blouse colour</legend><div class="opts" id="opt-colour"></div><p class="hint">We can also dye blouse fabric to match your saree.</p></fieldset>
+    <fieldset><legend>Border colour</legend><div class="opts" id="opt-border"></div></fieldset>
+    <fieldset><legend>Handwork</legend><div class="opts" id="opt-work"></div></fieldset>
+    <fieldset><legend>Cut and finishing</legend>
+      <label class="tick"><input type="checkbox" name="princess">Princess cut</label>
+      <label class="tick"><input type="checkbox" name="padded">Padded</label>
+      <label class="tick"><input type="checkbox" name="piping">Gold piping</label>
+      <label class="tick"><input type="checkbox" name="latkan">Latkans (tassels)</label>
+    </fieldset>
+  </form>
+</div></section>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <img src="images/logo.png" width="210" height="219" alt="Jayaishu Boutique &amp; Tailoring logo: a threaded needle through the letters JI, with scissors and a measuring tape" loading="lazy">
+    <div><h2>Visit</h2><p data-fill="address">B-G-20, Residensi Anjung Hijauan, Jalan Mutiara 1/15, Taman Mutiara Mas, 81300 Skudai, Johor</p><p data-fill="hours">Every day, 10:00 am to 10:00 pm</p><p data-fill="closed"></p></div>
+    <div><h2>Explore</h2><ul><li><a href="services.html">Services</a></li><li><a href="collection.html">Collection</a></li><li><a href="design.html">Design a blouse</a></li><li><a href="about.html">About</a></li><li><a href="faq.html">Common questions</a></li></ul></div>
+    <div><h2>Contact</h2><ul><li><a href="book.html">Book a consultation</a></li><li data-if="whatsapp" hidden><a data-link="whatsapp" href="#" target="_blank" rel="noopener">WhatsApp</a></li><li data-if="phone" hidden><a data-link="phone" data-fill="phone" href="#"></a></li><li data-if="email" hidden><a data-link="email" data-fill="email" href="#"></a></li><li data-if="instagram" hidden><a data-link="instagram" href="#" target="_blank" rel="noopener">Instagram</a></li><li data-if="tiktok" hidden><a data-link="tiktok" href="#" target="_blank" rel="noopener">TikTok</a></li><li data-if="facebook" hidden><a data-link="facebook" href="#" target="_blank" rel="noopener">Facebook</a></li></ul></div>
+  </div>
+  <div class="copy"><p style="width:min(1200px,100% - 40px);max-width:none;margin-inline:auto">&copy; <span data-year>2026</span> Jayaishu Boutique &amp; Tailoring. All rights reserved.</p></div>
+</footer>
+<a class="wa" data-if="whatsapp" data-link="whatsapp" href="#" target="_blank" rel="noopener" hidden>WhatsApp us</a>
+<script src="js/config.js"></script>
+<script src="js/blouse.js"></script>
+<script src="js/site.js"></script>
+</body>
+</html>
