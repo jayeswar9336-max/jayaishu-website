@@ -16,10 +16,10 @@ window.JAYAISHU = {
   // Optional. Used for enquiries if there is no WhatsApp number.
   email: "",
 
-  address: "B-G-20, Residensi Anjung Hijauan, Jalan Mutiara 1/15, Taman Mutiara Mas, 81300 Skudai, Johor",
+  address: "B-G-20, The Garden Residences, Jalan Mutiara 1/15, Taman Mutiara Mas, 81300 Skudai, Johor",
 
   // Google Maps: open your shop, press Share, paste the link here.
-  mapUrl: "https://www.google.com/maps/search/?api=1&query=B-G-20%2C%20Residensi%20Anjung%20Hijauan%2C%20Jalan%20Mutiara%201%2F15%2C%20Taman%20Mutiara%20Mas%2C%2081300%20Skudai%2C%20Johor",
+  mapUrl: "https://www.google.com/maps/search/?api=1&query=B-G-20%2C%20The%20Garden%20Residences%2C%20Jalan%20Mutiara%201%2F15%2C%20Taman%20Mutiara%20Mas%2C%2081300%20Skudai%2C%20Johor",
 
   // Full links, e.g. "https://www.instagram.com/yourname"
   instagram: "",
